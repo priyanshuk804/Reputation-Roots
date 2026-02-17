@@ -1,0 +1,37 @@
+# Node components
+node_modules/
+dist/
+build/
+.npm
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database (SQLite)
+*.db
+*.db-journal
+
+# Prisma
+/backend/prisma/migrations/
+
+# React Native / Expo
+.expo/
+*.jks
+*.p12
+*.key
+*.mobileprovision
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
